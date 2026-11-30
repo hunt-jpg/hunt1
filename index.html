@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HUNT MODS</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;700&display=swap">
+<style>
+:root{--rosa:#ff2bd6;--azul:#19e6ff;--verde:#45ff8f;--roxo:#9d4bff;color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#030207;color:#fff;font:500 18px/1.5 Rajdhani,system-ui,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(transparent 0 3px,#0004 3px 4px)}
+header{position:relative;text-align:center;padding:70px 16px 150px;overflow:hidden;background:radial-gradient(circle at 50% 100%,#5b1180,#030207 70%)}
+header::after{content:"";position:absolute;left:-60%;right:-60%;bottom:-20px;height:150px;background:linear-gradient(var(--rosa) 2px,transparent 2px) 0 0/40px 30px,linear-gradient(90deg,var(--rosa) 2px,transparent 2px) 0 0/40px 30px;transform:perspective(160px) rotateX(55deg);animation:chao 1s linear infinite;-webkit-mask:linear-gradient(transparent,#000)}
+h1{font:900 clamp(3rem,17vw,6.5rem)/1 Orbitron,sans-serif;letter-spacing:2px;text-shadow:-3px 0 var(--azul),3px 0 var(--rosa),0 0 30px var(--roxo);animation:glitch 3s infinite}
+header p{color:var(--azul);font-size:1.25rem;font-weight:700;margin:14px 0 26px;text-shadow:0 0 12px var(--azul)}
+.ir{display:inline-block;position:relative;z-index:1;color:#fff;text-decoration:none;border:2px solid var(--verde);border-radius:40px;padding:10px 28px;font-weight:700;box-shadow:0 0 18px var(--verde),inset 0 0 12px var(--verde)}
+main{max-width:960px;margin:auto;padding:36px 16px}
+h2{font:700 1.6rem Orbitron,sans-serif;text-align:center;margin-bottom:28px;text-shadow:0 0 14px var(--rosa)}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr));gap:28px}
+.card{border:2px solid transparent;border-radius:20px;overflow:hidden;background:linear-gradient(#0d0a18,#0d0a18) padding-box,linear-gradient(140deg,var(--k),transparent 45%,var(--k)) border-box;box-shadow:0 0 24px -4px var(--k);transition:transform .2s}
+.card:hover{transform:translateY(-6px)}
+.capa{height:150px;display:grid;place-items:center;background:radial-gradient(circle,var(--k),transparent 65%),repeating-linear-gradient(45deg,#ffffff0d 0 12px,transparent 12px 24px)}
+.capa b{font:900 3.6rem Orbitron,sans-serif;text-shadow:0 0 20px #000,0 0 8px #fff}
+.info{padding:20px;overflow-wrap:anywhere}
+.tag{color:var(--k);border:1px solid var(--k);border-radius:20px;padding:2px 12px;font-size:.85rem;font-weight:700}
+h3{font:700 1.3rem Orbitron,sans-serif;margin:12px 0 6px}
+.info p{color:#bdb6d6}
+.dl{display:block;margin-top:18px;padding:15px;text-align:center;text-decoration:none;border-radius:12px;background:var(--k);color:#05030a;font:900 1.05rem Orbitron,sans-serif;text-transform:uppercase;animation:pulsa 2s ease-in-out infinite}
+.dl:active{transform:scale(.96)}
+.ajuda{margin-top:44px;border:2px dashed var(--roxo);border-radius:20px;padding:24px}
+.ajuda ol{padding-left:22px}
+footer{text-align:center;padding:30px 16px;color:#8d85ab}
+@keyframes chao{to{background-position:0 30px,0 30px}}
+@keyframes pulsa{50%{box-shadow:0 0 26px var(--k)}}
+@keyframes glitch{0%,92%,100%{transform:none}94%{transform:translate(-4px,2px) skewX(8deg)}96%{transform:translate(4px,-2px) skewX(-8deg)}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
+summary{cursor:pointer;color:var(--k);font-weight:700;margin-top:14px}
+details ol{padding-left:22px;margin-top:8px}details li{margin-bottom:6px}
+code{color:var(--azul)}
+.info .aviso{margin-top:12px;font-size:.95rem}
+.card{display:flex;flex-direction:column}.info{flex:1;display:flex;flex-direction:column;align-items:stretch}.tag{align-self:flex-start}.dl{margin-top:auto}
+.grade{align-items:start}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>HUNT<br>MODS</h1>
+  <p>Os mods mais brabos, direto pra você</p>
+  <a class="ir" href="#mods">VER OS MODS</a>
+</header>
+
+<main id="mods">
+<h2>DOWNLOADS</h2>
+<div class="grade">
+
+<!-- MOD: copie de <article> até </article> para adicionar outro -->
+  <article class="card" style="--k:var(--rosa)">
+    <div class="capa"><b>LD</b></div>
+    <div class="info">
+      <span class="tag">CONSTRUÇÃO</span>
+      <h3>LiteDex</h3>
+      <p>Copie construções, veja em holograma e marque waypoints. Não precisa de OP.</p>
+      <details><summary>Como usar</summary><ol><li>Entre em um mundo ou servidor e chegue perto de uma construção.</li><li>Digite no chat <code>/selecionar 10x10</code> (o tamanho da área).</li><li>Na caixa que aparecer, escreva o nome e clique em <b>Salvar</b>. Só os blocos acima da área selecionada são copiados.</li><li>Renomeie um graveto na bigorna para <b>LiteDex</b>.</li><li>Segurando o graveto, aperte <b>Shift + botão direito</b> para abrir o menu de waypoints e construções.</li><li>Selecione uma construção, solte o Shift e clique com o <b>botão direito em um bloco</b>. O holograma vai aparecer.</li><li><b>Waypoints:</b> renomeie outro graveto para <b>Waypoint</b>, clique com o <b>botão direito</b>, escreva um nome e salve.</li></ol></details>
+      <p class="aviso">Funciona só no seu jogo (client).</p>
+      <a class="dl" href="litedex-1.2.0.jar" download>⬇ Baixar mod</a>
+    </div>
+  </article>
+  <article class="card" style="--k:var(--azul)">
+    <div class="capa"><b>MO</b></div>
+    <div class="info">
+      <span class="tag">MOBS</span>
+      <h3>Morph</h3>
+      <p>Transforme-se em mobs. Quase todos têm habilidades.</p>
+      <details><summary>Como usar</summary><ol><li>Aperte <b>F7</b>.</li><li>Escolha um mob no menu.</li><li>Pronto, você se transforma.</li></ol></details>
+      <p class="aviso">No multiplayer, o servidor também precisa ter o mod.</p>
+      <a class="dl" href="morph-2.0.0.jar" download>⬇ Baixar mod</a>
+    </div>
+  </article>
+  <article class="card" style="--k:var(--verde)">
+    <div class="capa"><b>OP</b></div>
+    <div class="info">
+      <span class="tag">ADM</span>
+      <h3>OpMod</h3>
+      <p>Menu ADM com itens superpoderosos.</p>
+      <details><summary>Como usar</summary><ol><li>Aperte <b>F7</b>.</li><li>Clique em um item do menu ADM e você vai recebê-lo.</li></ol></details>
+      <p class="aviso">Precisa de cheats ativados ou permissão de OP.</p>
+      <a class="dl" href="opmod.jar" download>⬇ Baixar mod</a>
+    </div>
+  </article>
+  <article class="card" style="--k:var(--roxo)">
+    <div class="capa"><b>HC</b></div>
+    <div class="info">
+      <span class="tag">HACK CLIENT</span>
+      <h3>Hunt Cheat</h3>
+      <p>Hack client com módulos de combate, ESP e utilidades.</p>
+      <details><summary>Como usar</summary><ol><li>Aperte <b>F7</b>.</li><li>Ative os módulos no menu.</li></ol></details>
+      <p class="aviso">Usar em servidor que proíbe hack pode dar ban.</p>
+      <a class="dl" href="hunt-cheat-2.0.0.jar" download>⬇ Baixar mod</a>
+    </div>
+  </article>
+
+</div>
+
+<section class="ajuda">
+  <h2>COMO INSTALAR</h2>
+  <ol>
+    <li>Use o <b>Minecraft Java 1.21.11</b> com <b>Java 21</b>.</li>
+    <li>Instale o <b>Fabric Loader</b> (0.18.1 ou mais novo).</li>
+    <li>Coloque o <b>Fabric API</b> na pasta <code>mods</code>.</li>
+    <li>Baixe o mod, coloque o arquivo <code>.jar</code> na mesma pasta e abra o jogo.</li>
+  </ol>
+  <p>Morph, OpMod e Hunt Cheat usam a tecla F7. Se der conflito, use um deles por vez.</p>
+</section>
+</main>
+
+<footer>HUNT MODS</footer>
+</body>
+</html>
